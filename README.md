@@ -1,16 +1,18 @@
-## Hi there 👋
-
-<!--
-**N-Neddermeyer/N-Neddermeyer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Nicolas Neddermeyer
+ 
+Desenvolvedor de software e estudante de Sistemas de Informação.
+ 
+Atualmente trabalho com Delphi, Spring Boot, JavaScript, Angular, Oracle e PostgreSQL. Em projetos pessoais e acadêmicos, uso Python, FastAPI, React e Electron.
+ 
+Tenho interesse em C++, computação gráfica e machine learning.
+ 
+<p><img src="https://raw.githubusercontent.com/N-Neddermeyer/N-Neddermeyer/nixie/nixie.svg" width="480" alt="Contador de commits"></p>
+ 
+<details open>
+<summary>Linguagens e estatísticas</summary>
+<br>
+ 
+<img src="https://raw.githubusercontent.com/N-Neddermeyer/N-Neddermeyer/nixie/perfil.svg" width="480" alt="Números do GitHub e linguagens mais usadas">
+ 
+</details>
+ 
